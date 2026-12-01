@@ -2,7 +2,7 @@
 
 Glad you found your way here :) 
 
-I like making GPUs go Brrrr. You will find interesting work of mine pinned. 
+I like making GPUs go Brrrr. You will find interesting work of mine pinned. Current focus:  GDN prefill kernels for Blackwell: https://github.com/mayankagarwals/MLSys-FlashLinfer-Contest
 
 <!--
 **mayankagarwals/mayankagarwals** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
